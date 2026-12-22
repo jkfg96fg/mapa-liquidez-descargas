@@ -1,15 +1,15 @@
 ﻿# Mapa de liquidez BTC: descargas
 
-Aquí se publican los instaladores de **Mapa de liquidez BTC** para Windows.
+Aquí se publican los instaladores de **Mapa de liquidez BTC** para Windows y Android.
 
 ## Android
 
-Descarga la APK desde el teléfono:
-**[MapaLiquidez-1.7.0.apk](https://github.com/jkfg96fg/mapa-liquidez-descargas/raw/main/android/MapaLiquidez-1.7.0.apk)**
+Desde el teléfono, entra en **[Releases](../../releases/latest)** y descarga
+`MapaLiquidez-X.Y.Z.apk` (abajo, en Assets).
 
 Ábrela y pulsa **Instalar** (Android pedirá permitir "apps de origen desconocido" para el
-navegador). Necesita Android 7 o superior (64 bits). Desde la próxima versión, la APK también
-estará en [Releases](../../releases/latest) junto al instalador de Windows.
+navegador). Necesita Android 7 o superior (64 bits). La app avisa sola cuando hay una
+versión nueva; descárgala e instálala encima de la anterior.
 
 ## Cómo instalar (Windows)
 
